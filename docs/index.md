@@ -235,7 +235,7 @@
 
 #### :material-email-outline: Let's connect
 
-<p class="sj-section-sub">Open to new opportunities and collaborations.</p>
+<p class="sj-section-sub">Open to new opportunities, collaborations and volunteering.</p>
 
 </div>
 
