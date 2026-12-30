@@ -942,12 +942,12 @@ window.SJRotate = window.SJRotate || (function () {
 
 /* ==========================================================================
    Recently added: pulls a small feed of the latest write-ups from a content
-   site (currently cybersecurity) and shows the newest few on the landing, so
+   site (cybersecurity, generalist-tech, python, devops) and shows the newest few on the landing, so
    the front page reflects that the learning is still active. The feed URL sits
    on the container (data-sj-recent); the section stays hidden until the fetch
    succeeds, so a blocked request or an empty feed simply shows nothing rather
    than an empty heading. Feed contract: latest.json, built by
-   hooks/latest_feed.py in the cybersecurity repo.
+   hooks/latest_feed.py in each content repo.
    ========================================================================== */
 (function () {
   var RECENT_N = 3;
@@ -970,9 +970,11 @@ window.SJRotate = window.SJRotate || (function () {
   function prettyDate(iso) {
     // iso is YYYY-MM-DD. Formatted by hand, not via Date(), so a timezone can
     // never roll the day back across midnight.
-    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || "");
+    // A month-only YYYY-MM (some pages only record "July 2026") shows as "Jul 2026".
+    var m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(iso || "");
     if (!m) return "";
-    return String(parseInt(m[3], 10)) + " " + (MONTHS[parseInt(m[2], 10) - 1] || "") + " " + m[1];
+    var mon = (MONTHS[parseInt(m[2], 10) - 1] || "") + " " + m[1];
+    return m[3] ? String(parseInt(m[3], 10)) + " " + mon : mon;
   }
 
   function meta(item) {
@@ -1031,16 +1033,23 @@ window.SJRotate = window.SJRotate || (function () {
 
   function fill(box) {
     if (box.__sjRecentDone) return;
-    var url = box.getAttribute("data-sj-recent");
-    if (!url) return;
+    // One or more feed URLs, space-separated. Each is fetched on its own, so
+    // one site being down or blocked just drops its items instead of hiding
+    // the whole band. The rest are merged and sorted newest first.
+    var urls = (box.getAttribute("data-sj-recent") || "").split(/\s+/).filter(Boolean);
+    if (!urls.length) return;
     box.__sjRecentDone = true;   // one attempt per element; a failure stays hidden
-    fetch(url, { cache: "no-cache" })
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (data) {
-        var items = data && Array.isArray(data.items) ? data.items : [];
-        if (items.length && render(box, items)) box.hidden = false;
-      })
-      .catch(function () { /* blocked or offline: the section stays hidden */ });
+    Promise.all(urls.map(function (url) {
+      return fetch(url, { cache: "no-cache" })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (data) { return data && Array.isArray(data.items) ? data.items : []; })
+        .catch(function () { return []; });
+    })).then(function (lists) {
+      var items = [].concat.apply([], lists).filter(function (it) { return it && it.url && it.title; });
+      // ISO dates sort as plain strings; ties keep feed order (stable sort).
+      items.sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
+      if (items.length && render(box, items)) box.hidden = false;
+    });
   }
 
   function init() {
