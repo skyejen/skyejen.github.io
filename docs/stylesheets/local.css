@@ -175,7 +175,7 @@ body:has(.sj-hero) .md-content h2::after, body:has(.sj-hero) .md-content h3::aft
 body:has(.sj-hero) .sj-hub h2 { margin-top: 0.5rem; margin-bottom: 0.12rem; padding-bottom: 0; }
 .sj-hubgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
 .sj-hubgrid > p { display: contents; }
-.sj-hubcard { display: grid; grid-template-columns: auto 1fr; grid-template-areas: "icon title" "desc desc"; gap: 0.08rem 0.5rem; align-content: center; height: 4rem; background: var(--sj-tile); border: 1px solid var(--sj-tile-border); border-radius: 12px; padding: 0.55rem 1rem 0.85rem; color: var(--sj-text) !important; transition: border-color .15s ease; }
+.sj-hubcard { display: grid; grid-template-columns: auto 1fr; grid-template-areas: "icon title" "desc desc"; gap: 0.08rem 0.5rem; align-content: center; height: 4rem; background: var(--sj-tile); border: 1px solid var(--sj-tile-border); border-radius: 12px; padding: 0.55rem 1rem 0.7rem; color: var(--sj-text) !important; transition: border-color .15s ease; }
 .sj-hubcard:hover { border-color: rgba(30,136,255,0.5); }
 .sj-hubcard > .sj-card-icon { grid-area: icon; align-self: center; }
 .sj-hubcard > .sj-card-title { grid-area: title; align-self: center; font-family: "Space Grotesk", sans-serif; font-weight: 700; color: var(--sj-heading); font-size: 0.84rem; }
