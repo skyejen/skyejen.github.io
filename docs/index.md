@@ -33,7 +33,7 @@
 
 <div class="sj-divider"></div>
 
-<div class="sj-recent sj-recent--band" data-sj-recent="https://skyejen.github.io/cybersecurity/latest.json https://skyejen.github.io/generalist-tech/latest.json https://skyejen.github.io/python/latest.json https://skyejen.github.io/devops/latest.json" data-sj-recent-style="band" data-sj-recent-limit="5" hidden>
+<div class="sj-recent sj-recent--band" data-sj-recent="https://skyejen.github.io/cybersecurity/latest.json https://skyejen.github.io/artificial-insanity/latest.json https://skyejen.github.io/shipyard/latest.json https://skyejen.github.io/devops/latest.json" data-sj-recent-style="band" data-sj-recent-limit="5" hidden>
 <span class="sj-recent-band-label">Latest</span>
 <div class="sj-recent-band"></div>
 </div>
@@ -61,7 +61,7 @@
 <div class="sj-carousel" markdown>
 <div class="sj-carousel-track" markdown>
 
-<a class="sj-feat-card" data-disc="ai built-ai" href="https://skyejen.github.io/generalist-tech/portfolio/ai-digital-twin/" markdown="span">
+<a class="sj-feat-card" data-disc="ai built-ai" href="https://skyejen.github.io/artificial-insanity/portfolio/ai-digital-twin/" markdown="span">
 <span class="sj-card-icon sj-card-icon--gold">:material-account-tie-voice-outline:</span>
 <span class="sj-card-title">AI Digital Twin</span>
 <span class="sj-card-desc">An agent that answers questions about my career background.</span>
@@ -93,7 +93,7 @@
 <span class="sj-feat-thumb" style="background-image:url(images/featured/ugs.png)"></span>
 </a>
 
-<a class="sj-feat-card" data-disc="software built-ai" href="https://skyejen.github.io/python/portfolio/living-stars/" markdown="span">
+<a class="sj-feat-card" data-disc="software built-ai" href="https://skyejen.github.io/shipyard/portfolio/living-stars/" markdown="span">
 <span class="sj-card-icon">:material-graph-outline:</span>
 <span class="sj-card-title">The Living Stars (App)</span>
 <span class="sj-card-desc">An interactive knowledge&#8209;graph star map, built full&#8209;stack while pairing with AI.</span>
@@ -109,7 +109,7 @@
 <span class="sj-feat-thumb" style="background-image:url(images/featured/living-stars-infra.png)"></span>
 </a>
 
-<a class="sj-feat-card" data-disc="software built-ai" href="https://skyejen.github.io/python/portfolio/meeting-meerkat/" markdown="span">
+<a class="sj-feat-card" data-disc="software built-ai" href="https://skyejen.github.io/shipyard/portfolio/meeting-meerkat/" markdown="span">
 <span class="sj-card-icon">:material-bell-ring-outline:</span>
 <span class="sj-card-title">Meeting Meerkat</span>
 <span class="sj-card-desc">A Python service that replaced a paid meeting&#8209;reminder tool.</span>
@@ -117,7 +117,7 @@
 <span class="sj-feat-thumb" style="background-image:url(images/featured/meeting-meerkat.png)"></span>
 </a>
 
-<a class="sj-feat-card" data-disc="software" href="https://skyejen.github.io/python/portfolio/detective-buggy/" markdown="span">
+<a class="sj-feat-card" data-disc="software" href="https://skyejen.github.io/shipyard/portfolio/detective-buggy/" markdown="span">
 <span class="sj-card-icon">:material-magnify:</span>
 <span class="sj-card-title">Detective Buggy</span>
 <span class="sj-card-desc">A full-stack Flask + Postgres detective game - my CS50 final project.</span>
@@ -125,7 +125,7 @@
 <span class="sj-feat-thumb" style="background-image:url(images/featured/detective-buggy.png)"></span>
 </a>
 
-<a class="sj-feat-card" data-disc="software built-ai" href="https://skyejen.github.io/python/portfolio/portfolio-site/" markdown="span">
+<a class="sj-feat-card" data-disc="software built-ai" href="https://skyejen.github.io/shipyard/portfolio/portfolio-site/" markdown="span">
 <span class="sj-card-icon">:material-creation-outline:</span>
 <span class="sj-card-title">Portfolio Site</span>
 <span class="sj-card-desc">This very site. Theme, layout and components, designed and built end to end while pairing with AI.</span>
@@ -159,13 +159,13 @@
 <span class="sj-card-desc">Labs, write-ups &amp; projects</span>
 </a>
 
-<a class="sj-hubcard" data-disc="ai" href="https://skyejen.github.io/generalist-tech/portfolio/" markdown="span">
+<a class="sj-hubcard" data-disc="ai" href="https://skyejen.github.io/artificial-insanity/portfolio/" markdown="span">
 <span class="sj-card-icon">:material-chip:</span>
 <span class="sj-card-title">AI Engineering</span>
 <span class="sj-card-desc">Agents &amp; AI tools</span>
 </a>
 
-<a class="sj-hubcard" data-disc="software" href="https://skyejen.github.io/python/portfolio/" markdown="span">
+<a class="sj-hubcard" data-disc="software" href="https://skyejen.github.io/shipyard/portfolio/" markdown="span">
 <span class="sj-card-icon">:material-code-tags:</span>
 <span class="sj-card-title">Software</span>
 <span class="sj-card-desc">Apps, sites &amp; automation</span>
@@ -193,13 +193,13 @@
 <span class="sj-card-desc">Notes, labs &amp; certifications</span>
 </a>
 
-<a class="sj-hubcard" data-disc="ai" href="https://skyejen.github.io/cybersecurity/learning/tryhackme/ai-security/" markdown="span">
+<a class="sj-hubcard" data-disc="ai" href="https://skyejen.github.io/artificial-insanity/learning/" markdown="span">
 <span class="sj-card-icon">:material-chip:</span>
 <span class="sj-card-title">AI Engineering</span>
 <span class="sj-card-desc">AI security notes</span>
 </a>
 
-<a class="sj-hubcard" data-disc="software" href="https://skyejen.github.io/python/learning/" markdown="span">
+<a class="sj-hubcard" data-disc="software" href="https://skyejen.github.io/shipyard/learning/" markdown="span">
 <span class="sj-card-icon">:material-code-tags:</span>
 <span class="sj-card-title">Software</span>
 <span class="sj-card-desc">Python notes &amp; mini-projects</span>
