@@ -33,7 +33,7 @@ body:has(.sj-hero) .md-content h2::after, body:has(.sj-hero) .md-content h3::aft
 
 /* discipline-coloured tile icons */
 [data-disc="cybersecurity"] > .sj-card-icon .twemoji svg { fill: var(--sj-gold) !important; }
-[data-disc="python"]       > .sj-card-icon .twemoji svg { fill: var(--sj-py) !important; }
+[data-disc="software"]     > .sj-card-icon .twemoji svg { fill: var(--sj-py) !important; }
 [data-disc="devops"]       > .sj-card-icon .twemoji svg { fill: var(--sj-purple) !important; }
 [data-disc="ai"]           > .sj-card-icon .twemoji svg { fill: var(--sj-green) !important; }
 
@@ -121,7 +121,7 @@ body:has(.sj-hero) .md-content h2::after, body:has(.sj-hero) .md-content h3::aft
 .sj-carousel-btn:hover { opacity: 1; color: var(--sj-gold); }
 .sj-carousel-btn:disabled { opacity: 0.2; cursor: default; pointer-events: none; }
 
-.sj-feat-card { display: grid; grid-template-columns: 1.5rem 12rem auto; grid-template-areas: "icon title thumb" "desc desc thumb" "tags tags thumb"; gap: 0.08rem 0.7rem; align-content: center; background: var(--sj-tile); border: 1px solid var(--sj-tile-border); border-radius: 12px; padding: 0.42rem 0.9rem; color: var(--sj-text) !important; transition: border-color .15s ease; }
+.sj-feat-card { display: grid; grid-template-columns: 1.5rem 12.5rem auto; grid-template-areas: "icon title thumb" "desc desc thumb" "tags tags thumb"; gap: 0.08rem 0.7rem; align-content: center; background: var(--sj-tile); border: 1px solid var(--sj-tile-border); border-radius: 12px; padding: 0.42rem 0.9rem; color: var(--sj-text) !important; transition: border-color .15s ease; }
 .sj-feat-card.sj-card--soon { border: 1px solid var(--sj-tile-border); opacity: 0.55; cursor: not-allowed; }
 .sj-feat-card.sj-card--soon:hover { border: 1px dashed rgba(30,136,255,0.55); }
 .sj-feat-card:hover { border-color: rgba(30,136,255,0.5); }
@@ -134,8 +134,8 @@ body:has(.sj-hero) .md-content h2::after, body:has(.sj-hero) .md-content h3::aft
 .sj-feat-thumb[style*="url"]::after { display: none; }
 
 /* two separate tags */
-.sj-tags { grid-area: tags; display: flex; gap: 0.4rem; align-self: end; margin-top: 0.35rem; }
-.sj-tag { font-family: "JetBrains Mono", monospace; font-size: 0.56rem; letter-spacing: 0.02em; color: var(--sj-blue); background: rgba(30,136,255,0.08); border: 1px solid rgba(30,136,255,0.28); border-radius: 999px; padding: 0.16rem 0.55rem; }
+.sj-tags { grid-area: tags; display: flex; gap: 0.3rem; align-self: end; margin-top: 0.35rem; }
+.sj-tag { white-space: nowrap; font-family: "JetBrains Mono", monospace; font-size: 0.56rem; letter-spacing: 0.02em; color: var(--sj-blue); background: rgba(30,136,255,0.08); border: 1px solid rgba(30,136,255,0.28); border-radius: 999px; padding: 0.16rem 0.55rem; }
 .sj-tag--live { color: var(--sj-green); background: rgba(86,217,163,0.08); border-color: rgba(86,217,163,0.3); }
 .sj-tag--soon { color: var(--sj-gold); background: rgba(242,193,78,0.08); border-color: rgba(242,193,78,0.3); }
 .sj-tag--ai { color: #b98cff; background: rgba(150,110,255,0.09); border-color: rgba(150,110,255,0.32); }

@@ -1,6 +1,6 @@
 # skyejen / skyejen.github.io
 
-The landing page for my portfolio: **[skyejen.github.io](https://skyejen.github.io)**. A bespoke MkDocs Material site (custom theme, featured carousel, discipline hubs) that ties together my cybersecurity, Python, DevOps, and generalist work.
+The landing page for my portfolio: **[skyejen.github.io](https://skyejen.github.io)**. A bespoke MkDocs Material site (custom theme, featured carousel, discipline hubs) that ties together my cybersecurity, AI engineering, software, and DevOps work.
 
 ## Jen's AI twin
 

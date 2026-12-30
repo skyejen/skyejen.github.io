@@ -47,7 +47,8 @@
 <div class="sj-filters">
 <button class="sj-filter is-active" data-filter="all">All</button>
 <button class="sj-filter" data-filter="cybersecurity">Cybersecurity</button>
-<button class="sj-filter" data-filter="python">Python</button>
+<button class="sj-filter" data-filter="ai">AI Engineering</button>
+<button class="sj-filter" data-filter="software">Software</button>
 <button class="sj-filter" data-filter="devops">DevOps</button>
 <span class="sj-filter-sep" aria-hidden="true"></span>
 <button class="sj-filter sj-filter--ai" data-filter="built-ai">Built with AI</button>
@@ -60,11 +61,11 @@
 <div class="sj-carousel" markdown>
 <div class="sj-carousel-track" markdown>
 
-<a class="sj-feat-card" data-disc="python built-ai" href="https://skyejen.github.io/generalist-tech/portfolio/ai-digital-twin/" markdown="span">
+<a class="sj-feat-card" data-disc="ai built-ai" href="https://skyejen.github.io/generalist-tech/portfolio/ai-digital-twin/" markdown="span">
 <span class="sj-card-icon sj-card-icon--gold">:material-account-tie-voice-outline:</span>
 <span class="sj-card-title">AI Digital Twin</span>
 <span class="sj-card-desc">An agent that answers questions about my career background.</span>
-<span class="sj-tags"><span class="sj-tag">Python</span><span class="sj-tag sj-tag--ai">Built with AI</span><span class="sj-tag sj-tag--live">Live</span></span>
+<span class="sj-tags"><span class="sj-tag">AI Engineering</span><span class="sj-tag sj-tag--ai">Built with AI</span><span class="sj-tag sj-tag--live">Live</span></span>
 <span class="sj-feat-thumb" style="background-image:url(images/featured/ai-twin.png)"></span>
 </a>
 
@@ -92,11 +93,11 @@
 <span class="sj-feat-thumb" style="background-image:url(images/featured/ugs.png)"></span>
 </a>
 
-<a class="sj-feat-card" data-disc="built-ai" href="https://skyejen.github.io/generalist-tech/portfolio/living-stars/" markdown="span">
+<a class="sj-feat-card" data-disc="software built-ai" href="https://skyejen.github.io/python/portfolio/living-stars/" markdown="span">
 <span class="sj-card-icon">:material-graph-outline:</span>
 <span class="sj-card-title">The Living Stars (App)</span>
 <span class="sj-card-desc">An interactive knowledge&#8209;graph star map, built full&#8209;stack while pairing with AI.</span>
-<span class="sj-tags"><span class="sj-tag sj-tag--ai">Built with AI</span><span class="sj-tag sj-tag--live">Live</span></span>
+<span class="sj-tags"><span class="sj-tag">Software</span><span class="sj-tag sj-tag--ai">Built with AI</span><span class="sj-tag sj-tag--live">Live</span></span>
 <span class="sj-feat-thumb" style="background-image:url(images/featured/living-stars-app.png)"></span>
 </a>
 
@@ -108,27 +109,27 @@
 <span class="sj-feat-thumb" style="background-image:url(images/featured/living-stars-infra.png)"></span>
 </a>
 
-<a class="sj-feat-card" data-disc="python built-ai" href="https://skyejen.github.io/python/portfolio/meeting-meerkat/" markdown="span">
+<a class="sj-feat-card" data-disc="software built-ai" href="https://skyejen.github.io/python/portfolio/meeting-meerkat/" markdown="span">
 <span class="sj-card-icon">:material-bell-ring-outline:</span>
 <span class="sj-card-title">Meeting Meerkat</span>
 <span class="sj-card-desc">A Python service that replaced a paid meeting&#8209;reminder tool.</span>
-<span class="sj-tags"><span class="sj-tag">Python</span><span class="sj-tag sj-tag--ai">Built with AI</span><span class="sj-tag sj-tag--live">Live</span></span>
+<span class="sj-tags"><span class="sj-tag">Software</span><span class="sj-tag sj-tag--ai">Built with AI</span><span class="sj-tag sj-tag--live">Live</span></span>
 <span class="sj-feat-thumb" style="background-image:url(images/featured/meeting-meerkat.png)"></span>
 </a>
 
-<a class="sj-feat-card" data-disc="python" href="https://skyejen.github.io/python/portfolio/detective-buggy/" markdown="span">
+<a class="sj-feat-card" data-disc="software" href="https://skyejen.github.io/python/portfolio/detective-buggy/" markdown="span">
 <span class="sj-card-icon">:material-magnify:</span>
 <span class="sj-card-title">Detective Buggy</span>
 <span class="sj-card-desc">A full-stack Flask + Postgres detective game - my CS50 final project.</span>
-<span class="sj-tags"><span class="sj-tag">Python</span><span class="sj-tag sj-tag--live">Live</span></span>
+<span class="sj-tags"><span class="sj-tag">Software</span><span class="sj-tag sj-tag--live">Live</span></span>
 <span class="sj-feat-thumb" style="background-image:url(images/featured/detective-buggy.png)"></span>
 </a>
 
-<a class="sj-feat-card" data-disc="built-ai" href="https://skyejen.github.io/generalist-tech/portfolio/portfolio-site/" markdown="span">
+<a class="sj-feat-card" data-disc="software built-ai" href="https://skyejen.github.io/python/portfolio/portfolio-site/" markdown="span">
 <span class="sj-card-icon">:material-creation-outline:</span>
 <span class="sj-card-title">Portfolio Site</span>
 <span class="sj-card-desc">This very site. Theme, layout and components, designed and built end to end while pairing with AI.</span>
-<span class="sj-tags"><span class="sj-tag sj-tag--ai">Built with AI</span><span class="sj-tag sj-tag--live">Live</span></span>
+<span class="sj-tags"><span class="sj-tag">Software</span><span class="sj-tag sj-tag--ai">Built with AI</span><span class="sj-tag sj-tag--live">Live</span></span>
 <span class="sj-feat-thumb" style="background-image:url(images/featured/portfolio-site.png)"></span>
 </a>
 
@@ -158,22 +159,22 @@
 <span class="sj-card-desc">Labs, write-ups &amp; projects</span>
 </a>
 
-<a class="sj-hubcard" data-disc="python" href="https://skyejen.github.io/python/portfolio/" markdown="span">
-<span class="sj-card-icon">:material-language-python:</span>
-<span class="sj-card-title">Python</span>
-<span class="sj-card-desc">Apps &amp; projects</span>
+<a class="sj-hubcard" data-disc="ai" href="https://skyejen.github.io/generalist-tech/portfolio/" markdown="span">
+<span class="sj-card-icon">:material-chip:</span>
+<span class="sj-card-title">AI Engineering</span>
+<span class="sj-card-desc">Agents &amp; AI tools</span>
+</a>
+
+<a class="sj-hubcard" data-disc="software" href="https://skyejen.github.io/python/portfolio/" markdown="span">
+<span class="sj-card-icon">:material-code-tags:</span>
+<span class="sj-card-title">Software</span>
+<span class="sj-card-desc">Apps, sites &amp; automation</span>
 </a>
 
 <a class="sj-hubcard" data-disc="devops" href="https://skyejen.github.io/devops/portfolio/" markdown="span">
 <span class="sj-card-icon">:material-server-network:</span>
 <span class="sj-card-title">DevOps</span>
 <span class="sj-card-desc">Incidents, CI/CD &amp; infra</span>
-</a>
-
-<a class="sj-hubcard" data-disc="generalist" href="https://skyejen.github.io/generalist-tech/portfolio/" markdown="span">
-<span class="sj-card-icon">:material-toy-brick-outline:</span>
-<span class="sj-card-title">Generalist Tech</span>
-<span class="sj-card-desc">Full-stack apps, tools &amp; experiments</span>
 </a>
 
 </div>
@@ -192,22 +193,22 @@
 <span class="sj-card-desc">Notes, labs &amp; certifications</span>
 </a>
 
-<a class="sj-hubcard" data-disc="python" href="https://skyejen.github.io/python/learning/" markdown="span">
-<span class="sj-card-icon">:material-language-python:</span>
-<span class="sj-card-title">Python</span>
-<span class="sj-card-desc">Notes, mini-projects &amp; concepts</span>
+<a class="sj-hubcard" data-disc="ai" href="https://skyejen.github.io/cybersecurity/learning/tryhackme/ai-security/" markdown="span">
+<span class="sj-card-icon">:material-chip:</span>
+<span class="sj-card-title">AI Engineering</span>
+<span class="sj-card-desc">AI security notes</span>
+</a>
+
+<a class="sj-hubcard" data-disc="software" href="https://skyejen.github.io/python/learning/" markdown="span">
+<span class="sj-card-icon">:material-code-tags:</span>
+<span class="sj-card-title">Software</span>
+<span class="sj-card-desc">Python notes &amp; mini-projects</span>
 </a>
 
 <div class="sj-hubcard sj-card--soon" data-disc="devops" markdown="span">
 <span class="sj-card-icon">:material-server-network:</span>
 <span class="sj-card-title">DevOps</span>
 <span class="sj-card-desc">Notes, guides &amp; playbooks</span>
-</div>
-
-<div class="sj-hubcard sj-card--soon" data-disc="generalist" markdown="span">
-<span class="sj-card-icon">:material-toy-brick-outline:</span>
-<span class="sj-card-title">Generalist Tech</span>
-<span class="sj-card-desc">Notes &amp; experiments</span>
 </div>
 
 </div>
