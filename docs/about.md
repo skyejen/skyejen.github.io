@@ -2,13 +2,19 @@
 
 [:material-arrow-left: Back to home](../){ .sj-back }
 
-Hi, I'm Jen. For about a decade I've been the person teams hand the messy, hard-to-pin-down problems to. I came into it sideways, through language: my first job was localisation testing on AAA console games. From there I grew fast, owning certification for major titles, leading QA teams across languages, cultures, and time zones, and standing up quality from scratch at new studios. Today I'm Technical Operations Manager at a game studio, where I run the entire QA function, release operations, and the internal tooling and automation the team depends on. I've also recently taken over the CI/CD pipelines and DevOps services, learning as I go while keeping operations solid and the team unblocked.
+Hi, I'm Jen. I'm an AI engineer with 10 years of breaking things in QA, now transitioning into offensive security. I came into tech sideways, through language: my first job was localisation testing on AAA console games. From there I grew fast, owning certification for major titles, leading QA teams across languages, cultures, and time zones, and standing up quality from scratch at new studios. Most recently in games I was a Technical Operations Manager, running QA, release operations, and the internal tooling the team depended on, and looking after the CI/CD pipelines too.
+
+These days I'm an AI Engineer at Assemble You, an e-learning company. I design and build agentic workflows, AI pipelines, and internal tools, using AI-assisted development throughout. I work with a security-first mindset, and I test what I build by trying to break it, then fix what I find before anyone has to rely on it.
 
 The thread through all of it is the same. I see around corners, I own problems whether or not they're technically mine, and I don't stop until things actually work end to end. Technical enough to dig into the logs, human enough to translate them for everyone else. I like leaving a place more organised than I found it, with the docs written, the process repeatable, and nothing that only runs because someone remembers to ask me.
 
 ## :material-map-marker-path: Where I'm headed
 
-Now I'm growing into cybersecurity, DevOps, and AI, and I mean growing *into* it: hands-on and in the open. That has looked like reviving a self-hosted service that had sat broken for weeks on a shared production server (where a wrong move could have taken the rest of the team's tooling down with it), tracing a silently failing pipeline to a quiet permissions change, building home labs and detection rules, working through TryHackMe, and shipping real things (this site included) while pairing with AI. The portfolio pieces and learning notes here are me showing my work as I go.
+I'm working towards offensive security, studying theory and practising with challenges, labs and projects. I'm currently focusing on TryHackMe's Jr Penetration Tester and AI Security paths with occasional side quests, and [writing up how I got in](https://skyejen.github.io/cybersecurity/learning/) once I have.
+
+In my own projects I build agents and agentic workflows. I think about security from the design stage, and once the first iteration is ready, I attack it to see which guardrails hold up and iterate until they hold consistently.
+
+On this site you will also find the work that got me here, like reviving a self-hosted service that had sat broken for weeks on a shared production server, tracing a silently failing pipeline to a quiet permissions change, building home labs and detection rules, and shipping real things (this site included) via AI-assisted development.
 
 ## :material-account-heart-outline: How I work
 
