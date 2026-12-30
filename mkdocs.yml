@@ -21,8 +21,8 @@ theme:
   font:
     text: Inter
     code: JetBrains Mono
-  logo: images/main-v2-1.png
-  favicon: images/main-v2-1.png
+  logo: images/main-v2-2.png
+  favicon: images/main-v2-2.png
   icon:
     repo: fontawesome/brands/github
 
