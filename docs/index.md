@@ -222,7 +222,7 @@
 
 ### :material-account-outline: About me
 
-<p class="sj-section-sub">QA and TechOps background, now moving into cybersecurity, DevOps and AI.</p>
+<p class="sj-section-sub">AI engineer with 10 years in QA, now transitioning into offensive security. I design, build and iterate with a security-first mindset.</p>
 
 </div>
 

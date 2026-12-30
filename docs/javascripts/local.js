@@ -33,9 +33,9 @@ window.SJRotate = window.SJRotate || (function () {
   var snippets = [
     { lang: "python", code:
 "jen = {\n" +
-"    \"was\": [\"QA\", \"tech ops\"],\n" +
-"    \"now\": [\"security\", \"devops\", \"ai\"],\n" +
-"    \"fuel\": \"preworkout and coffee\",\n" +
+"    \"was\": \"QA and tech ops\",\n" +
+"    \"now\": \"AI engineering\",\n" +
+"    \"next\": \"offensive security\",\n" +
 "}" },
     { lang: "python", code:
 "while curious:  # i.e. always\n" +
@@ -44,7 +44,7 @@ window.SJRotate = window.SJRotate || (function () {
 "    lesson = figure_out(problem)\n" +
 "    write_up(lesson)" },
     { lang: "bash", code:
-"for topic in security devops ai; do\n" +
+"for topic in security ai devops; do\n" +
 "    learn \"$topic\"\n" +
 "    build \"$topic\"\n" +
 "    document \"$topic\"\n" +
